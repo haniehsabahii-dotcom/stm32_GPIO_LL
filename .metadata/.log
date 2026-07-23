@@ -14,3 +14,16 @@ Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/hani
 
 !ENTRY org.eclipse.cdt.core 1 0 2026-07-16 20:11:22.933
 !MESSAGE Indexed 'stm32_GPIO_LL' (19 sources, 115 headers) in 1.87 sec: 10,244 declarations; 36,356 references; 1 unresolved inclusions; 92 syntax errors; 240 unresolved names (0.51%)
+!SESSION 2026-07-23 19:05:08.406 -----------------------------------------------
+eclipse.buildId=Version 2.2.0
+java.version=21.0.10
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=macosx, ARCH=aarch64, WS=cocoa, NL=en_IT
+Framework arguments:  -keyring /Users/hanieh.sabahi/.eclipse_keyring
+Command-line arguments:  -os macosx -ws cocoa -arch aarch64 -keyring /Users/hanieh.sabahi/.eclipse_keyring
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-07-23 19:05:16.021
+!MESSAGE Log4j2 initialized with config file /Users/hanieh.sabahi/Documents/repository/stm32_GPIO_LL/.metadata/.log4j2.xml
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-07-23 19:05:21.336
+!MESSAGE Started RMI Server, listening on port 41337
